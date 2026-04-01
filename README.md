@@ -1,7 +1,12 @@
 
 # 💫 Hi 👋, I'm Ramjee Chaurasiya
 ** **
+A passionate B.Tech IT student focused on building scalable and impactful tech solutions.
 
+💻 I enjoy working with Web Development, Data Structures & Algorithms, and Cloud Technologies
+⚙️ Skilled in C++, JavaScript, React, Node.js, and Git
+📊 Currently exploring AWS & Data Engineering
+🚀 Love turning ideas into real-world projects
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Ramjee](https://www.linkedin.com/in/ramjee-chaurasiya-905857203/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ramjeechaurasiya3971@gmail.com) 
